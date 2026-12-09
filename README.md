@@ -43,7 +43,7 @@ Depois de reinstalar os aplicativos, encerre o Launchpad e restaure esse arquivo
 Requer as ferramentas de desenvolvimento da Apple com um compilador Swift compatível. No Terminal, dentro da pasta do projeto:
 
 ```sh
-./compilar.command
+zsh compilar.command
 ```
 
 O script cria `Launchpad Clássico.app` na pasta atual e aplica uma assinatura local. A compilação usa o destino `arm64-apple-macos14.0`.

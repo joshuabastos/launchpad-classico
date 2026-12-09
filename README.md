@@ -9,7 +9,7 @@ Lançador nativo para macOS inspirado no Launchpad do Sequoia, com grade em tela
 3. Descompacte e arraste **Launchpad Clássico.app** para a pasta **Aplicativos**.
 4. Abra o aplicativo. Para mantê-lo no Dock, clique com o botão direito no ícone e escolha **Opções → Manter no Dock**.
 
-A compilação disponível é para **Macs com Apple Silicon** (M1 ou posterior) e macOS 14 ou posterior. Foi testada no macOS Tahoe 26.6.2. Como o repositório é privado, é necessário entrar na conta do GitHub com acesso ao projeto para baixar os arquivos.
+A compilação disponível é para **Macs com Apple Silicon** (M1 ou posterior) e macOS 14 ou posterior. Foi testada no macOS Tahoe 26.6.2. O repositório e os downloads são públicos; não é necessário entrar no GitHub para baixar o aplicativo. O repositório original é mantido pelo proprietário, sem colaboradores com acesso de escrita. Outras pessoas podem consultar o código, criar cópias próprias (forks) e sugerir alterações por pull requests, que dependem de aprovação do proprietário.
 
 O aplicativo usa assinatura local e ainda não é notarizado pela Apple. Após um download, o macOS pode solicitar autorização para abrir. Consulte as [orientações da Apple](https://support.apple.com/en-us/102445); não é necessário desativar as proteções do sistema.
 

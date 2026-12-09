@@ -1,0 +1,9 @@
+.DS_Store
+.AppleDouble/
+__MACOSX/
+.build-cache/
+*.app/
+*.zip
+*.dSYM/
+layout.json
+backups/

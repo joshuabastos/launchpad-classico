@@ -1,0 +1,76 @@
+LAUNCHPAD CLÁSSICO — versão 1.3
+
+Um lançador nativo para macOS, inspirado no Launchpad do Sequoia.
+Feito para este Mac com Apple Silicon. Não é um aplicativo da Apple.
+
+ABRIR
+Dê dois cliques em “Launchpad Clássico.app”. Você pode movê-lo para a
+pasta Aplicativos pelo Finder. Para fixar no Dock, abra o app, clique com
+o botão direito no ícone e escolha Opções > Manter no Dock.
+
+USAR
+• Clique num app para abri-lo.
+• Digite para buscar. Enter abre o resultado selecionado ou o primeiro.
+• Clique numa área vazia, mantenha o mouse pressionado e arraste para
+  os lados para mudar de página. Arrastes curtos voltam à página atual.
+• Também é possível usar a rolagem com dois dedos, as setas
+  esquerda/direita com a busca vazia ou os pontos inferiores.
+• Esc limpa a busca, volta da pasta ou fecha o lançador.
+• Control + Option + L abre ou fecha enquanto o app estiver em execução.
+• O ícone da grade na barra de menus também permite abrir e encerrar.
+• Command + R atualiza a lista de aplicativos instalados.
+
+ORGANIZAR
+• Arraste um app para o centro de outro e segure por um instante.
+  Quando aparecer a prévia animada da pasta, solte para agrupá-los.
+  Afastar o app cancela a prévia. Soltar antes da prévia apenas reordena.
+• Arraste para perto da borda de outro ícone para mudar a ordem.
+• Para mover um ícone entre páginas, segure-o na borda direita ou
+  esquerda por meio segundo. A página vira sem soltar o mouse.
+  Continue arrastando e solte onde deseja colocá-lo.
+• Clique no nome da pasta na grade ou no título dentro dela para editar.
+  Enter salva; Esc cancela. Clicar fora do campo também salva.
+• O botão direito mantém as opções de renomear ou desfazer uma pasta.
+• Dentro da pasta, clique com o botão direito no app para retirá-lo.
+• A organização fica salva automaticamente para a próxima abertura.
+
+SOBRE ESTA VERSÃO
+Recria a grade em tela cheia, fundo desfocado, busca, páginas e pastas.
+Não restaura o componente original da Apple. O gesto de pinça com quatro
+dedos, a exclusão de apps pela grade e o modo de edição com ícones
+“tremendo” não estão incluídos. A primeira página começa em ordem
+alfabética; o app não importa a organização antiga do Sequoia.
+
+O app não altera arquivos do sistema e não exige acesso de Acessibilidade
+nem gravação de tela. Usa a imagem do desktop disponível pelo macOS;
+com alguns papéis de parede dinâmicos, usa um fundo translúcido.
+
+O atalho não inicia o aplicativo se ele estiver encerrado. Para ter o
+atalho disponível após reiniciar o Mac, adicione o app em Ajustes do
+Sistema > Geral > Itens de Início. Se outro app já usar o mesmo atalho,
+abra pelo Dock ou pelo ícone da barra de menus.
+
+Este app tem assinatura local, sem notarização da Apple.
+Configuração: ~/Library/Application Support/LaunchpadClassico/layout.json
+Para remover, encerre pelo menu e arraste o app para a Lixeira.
+
+ALTERAÇÕES NA VERSÃO 1.1
+A janela e o fundo são reutilizados ao reabrir. O processamento do papel
+de parede, a leitura dos ícones e a descoberta dos apps acontecem sem
+bloquear a interface. Corrigidos o arraste da página pelo fundo e a
+virada de página ao segurar um ícone nas bordas, nos dois sentidos.
+
+ALTERAÇÕES NA VERSÃO 1.2
+A tela ultralarga de aproximadamente 49 polegadas usa uma grade ampliada.
+Na resolução 5120 × 1440, são 16 colunas e 5 linhas: até 80 aplicativos
+por página, ocupando 91% da largura. Nos outros monitores, a grade
+continua com o padrão anterior. O modo é escolhido automaticamente
+conforme o monitor em que o Launchpad é aberto. A ordem dos apps e
+as pastas são compartilhadas; o número de páginas se adapta à tela.
+
+ALTERAÇÕES NA VERSÃO 1.3
+Edição do nome pelo clique na legenda da pasta ou no título da pasta
+aberta, com Enter para salvar e Esc para cancelar. Prévia animada
+ao manter um app sobre outro, com miniaturas dentro da futura pasta.
+A prévia também permite adicionar um app a uma pasta existente.
+O app atualizado foi instalado na pasta Aplicativos.
